@@ -1,0 +1,25 @@
+{
+  "app_title": "Garden Guide",
+  "categories": [
+    {
+      "name": "Flowers",
+      "articles": [
+        {
+          "title": "How to grow roses",
+          "image": "https://images.unsplash.com/photo-rose",
+          "content": "Water roses every morning and ensure sunlight."
+        }
+      ]
+    },
+    {
+      "name": "Vegetables",
+      "articles": [
+        {
+          "title": "Growing tomatoes",
+          "image": "https://images.unsplash.com/photo-tomato",
+          "content": "Use rich soil and water daily."
+        }
+      ]
+    }
+  ]
+}
