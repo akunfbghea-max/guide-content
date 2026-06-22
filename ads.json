@@ -1,0 +1,32 @@
+{
+  "ads_enabled": true,
+
+  "test_mode": true,
+
+  "admob": {
+    "app_id": "ca-app-pub-xxxxxxxxxxxxxxxx~xxxxxxxxxx"
+  },
+
+  "banner": {
+    "enabled": true,
+    "placement": "bottom",
+
+    "test_ad_unit_id": "ca-app-pub-3940256099942544/6300978111"
+  },
+
+  "interstitial": {
+    "enabled": true,
+
+    "test_ad_unit_id": "ca-app-pub-3940256099942544/1033173712",
+
+    "show_after_action": 3,
+
+    "cooldown_seconds": 60
+  },
+
+  "rewarded": {
+    "enabled": false,
+
+    "test_ad_unit_id": "ca-app-pub-3940256099942544/5224354917"
+  }
+}
